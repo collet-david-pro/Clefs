@@ -1,0 +1,22 @@
+{
+  "titre": "Gestionnaire de Clés",
+  "accroche": "Gérer les prêts, les retours et l'inventaire des clés d'un établissement scolaire, dans une application Windows sans installation.",
+  "univers": "pro",
+  "categorie": "Outils EPLE",
+  "statut": "en-production",
+  "debut": "2025-12",
+  "couverture": "docs/images/app-tableau-de-bord.png",
+  "captures": [
+    { "src": "docs/images/app-nouveau-pret.png", "legende": "Nouveau prêt et trousseau calculé" },
+    { "src": "docs/images/app-fiche-detenteur.png", "legende": "Fiche d'un détenteur" },
+    { "src": "docs/images/app-inventaire.png", "legende": "Inventaire rapide" },
+    { "src": "docs/images/app-plan-de-cles.png", "legende": "Plan de clés" },
+    { "src": "docs/images/pdf-bon-de-remise.png", "legende": "Bon de remise PDF" },
+    { "src": "docs/images/app-tableau-de-bord-sombre.png", "legende": "Mode sombre" }
+  ],
+  "ia": {
+    "outils": ["Claude Code"],
+    "role": "généré",
+    "note": "Conçu et codé par Claude (Claude Code). David a défini le besoin du collège, testé chaque version en conditions réelles et validé chaque étape, jusqu'à la refonte complète de la V4."
+  }
+}
